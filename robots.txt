@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lievito-pasteleria.cjherrera-trabajo.workers.dev/sitemap.xml
