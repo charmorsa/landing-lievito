@@ -2,9 +2,9 @@
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.hostname === 'falta1.cjherrera-trabajo.workers.dev') {
+    if (url.hostname === 'lievito-pasteleria.cjherrera-trabajo.workers.dev') {
       url.protocol = 'https:';
-      url.host = 'info.falta1.net';
+      url.host = 'lievito-pasteleria.morsa.win';
       return Response.redirect(url.href, 301);
     }
     const response = await env.ASSETS.fetch(request);

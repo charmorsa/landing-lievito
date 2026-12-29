@@ -37,9 +37,9 @@ jobs:
           set -euo pipefail
           tag="v$(date -u +%Y.%m.%d)-${GITHUB_RUN_NUMBER}"
           zip -q -r landing-html.zip dist
-          printf 'Commit publicado y verificado: %s\n\nSitio: https://info.falta1.net/\n\nEl ZIP incluye los archivos estáticos preparados para esta versión.\n' "$GITHUB_SHA" > release-notes.md
+          printf 'Commit publicado y verificado: %s\n\nSitio: https://lievito-pasteleria.morsa.win/\n\nEl ZIP incluye los archivos estáticos preparados para esta versión.\n' "$GITHUB_SHA" > release-notes.md
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "La release $tag ya existe; se conserva."
           else
-            gh release create "$tag" landing-html.zip --target "$GITHUB_SHA" --title "Falta 1 $tag" --notes-file release-notes.md
+            gh release create "$tag" landing-html.zip --target "$GITHUB_SHA" --title "Lievito Pastelería $tag" --notes-file release-notes.md
           fi

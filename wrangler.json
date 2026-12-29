@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "falta1",
+  "name": "lievito-pasteleria",
   "account_id": "32cea642cc2d5a6d080b378c520ac069",
   "main": "worker.js",
   "compatibility_date": "2026-12-29",
@@ -13,6 +13,6 @@
     "run_worker_first": true
   },
   "routes": [
-    { "pattern": "info.falta1.net", "custom_domain": true }
+    { "pattern": "lievito-pasteleria.morsa.win", "custom_domain": true }
   ]
 }
