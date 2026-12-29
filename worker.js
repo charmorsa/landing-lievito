@@ -4,7 +4,7 @@ export default {
     const url = new URL(request.url);
     if (url.hostname === 'lievito-pasteleria.cjherrera-trabajo.workers.dev') {
       url.protocol = 'https:';
-      url.host = 'lievito-pasteleria.morsa.win';
+      url.host = 'lievito-pasteleria.cjherrera-trabajo.workers.dev';
       return Response.redirect(url.href, 301);
     }
     const response = await env.ASSETS.fetch(request);
